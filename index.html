@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Smartwatch Présentation</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <div class="logo">
+        <img src="Images/smartwatch logo.jpg" alt="Logo Smartwatch" />
+      </div>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#home">Accueil</a></li>
+          <li><a href="#product">Produit</a></li>
+          <li><a href="#features">Fonctionnalités</a></li>
+          <li><a href="#reviews">Avis</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="menu-toggle" id="mobile-menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="container">
+      <h1>Découvrez la nouvelle smartwatch</h1>
+      <p>Une nouvelle technologie à votre poignet qui vous connecte au monde entier</p>
+      <a href="#product" class="btn">Découvrir</a>
+    </div>
+  </section>
+
+  <section class="product" id="product">
+    <div class="container">
+      <h2>Notre smartwatch</h2>
+      <div class="product-gallery">
+        <img src="Images/smartwatch x100.jpg" alt="Photo smartwatch 2" />
+        <img src="Images/smartwatch2.jpg" alt="Photo smartwatch 3" />
+      </div>
+      <p>Montre connectée dernière génération avec suivi santé, notification, GPS et bien plus.</p>
+      <ul>
+        <li>Autonomie : 48h</li>
+        <li>Étanche jusqu'à 50m</li>
+        <li>Compatible iOS et Android</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="features" id="features">
+    <div class="container">
+      <h2>Fonctionnalités principales</h2>
+      <ul class="feature-list">
+        <li>Suivi santé et activité</li>
+        <li>Notifications en temps réel</li>
+        <li>GPS intégré</li>
+        <li>Autonomie longue durée</li>
+        <li>Design élégant et personnalisable</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews">
+    <div class="container">
+      <h2>Avis clients</h2>
+      <div class="reviews-list">
+        <div class="review">
+          <p>"Cette montre m'aide à recevoir des notifications même sans mon téléphone à proximité."</p>
+          <strong>- Rita</strong>
+        </div>
+        <div class="review">
+          <p>"Cette montre m'aide beaucoup pour identifier ma localisation grâce à son GPS intégré."</p>
+          <strong>- Fatah</strong>
+        </div>
+        <div class="review">
+          <p>"Smartwatch est vraiment très pratique pour suivre ma santé et mes activités au quotidien."</p>
+          <strong>- Maxence</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="container">
+      <h2>Contactez-nous</h2>
+      <form id="contact-form">
+        <label for="name">Nom :</label>
+        <input type="text" id="name" name="name" placeholder="Votre nom" required />
+
+        <label for="email">Email :</label>
+        <input type="email" id="email" name="email" placeholder="Votre email" required />
+
+        <label for="message">Message :</label>
+        <textarea id="message" name="message" rows="4" placeholder="Votre message" required></textarea>
+
+        <button type="submit" class="btn btn-primary">Envoyer</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>© 2025 Smartwatch. Tous droits réservés.</p>
+      <a href="https://www.instagram.com" target="_blank" rel="noopener" class="social-link">Instagram</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
